@@ -44,7 +44,7 @@ body {
   margin: 0;
   background: #fff;
   color: var(--main);
-  font: 400 13.5px/1.6 Inter, Arial, sans-serif;
+  font: 400 15px/1.65 Inter, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -182,7 +182,7 @@ img {
   position: relative;
   padding: 30px 0;
   color: #071b49;
-  font-size: 12.5px;
+  font-size: 13.5px;
   font-weight: 600;
   line-height: 1.4;
   white-space: nowrap;
@@ -250,49 +250,53 @@ img {
 
 /* Hero */
 .hero {
-  min-height: 440px;
+  min-height: 490px;
   position: relative;
   overflow: hidden;
-  background: var(--navy);
+  background: #072882;
   color: #fff;
   isolation: isolate;
 }
 
-.hero-pattern {
+.hero-bg-wrap {
   position: absolute;
-  z-index: -1;
   inset: 0;
-  background: radial-gradient(ellipse at 20% 90%, #1d438d 0, transparent 52%),
-    linear-gradient(110deg, #102d73, #0d2867 60%, #071b49 100%);
+  z-index: -1;
 }
 
-.hero-pattern:before {
-  content: "";
+.hero-bg-desktop {
+  display: block;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.hero-bg-mobile {
+  display: none;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+.hero-scrim {
   position: absolute;
-  left: 36%;
-  top: -270px;
-  width: 540px;
-  height: 800px;
-  border-radius: 50%;
-  border: 1px solid #ffffff10;
-  box-shadow: 0 0 0 40px #ffffff07, 0 0 0 80px #ffffff05;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(6, 22, 63, 0.45) 0%, rgba(6, 22, 63, 0.2) 52%, rgba(6, 22, 63, 0) 75%);
+  pointer-events: none;
 }
 
 .hero-content {
   position: relative;
   width: min(1280px, calc(100% - 64px));
-  min-height: 440px;
+  min-height: 490px;
   margin: auto;
-  display: grid;
-  grid-template-columns: 56% 44%;
+  display: flex;
   align-items: center;
 }
 
 .hero-copy {
   position: relative;
   z-index: 3;
-  padding: 36px 32px 36px 0;
-  max-width: 680px;
+  padding: 40px 24px 56px 0;
+  max-width: 600px;
 }
 
 .admissions-pill {
@@ -318,14 +322,14 @@ img {
 }
 
 .hero h1 {
-  margin: 14px 0 10px;
-  font: 800 40px/1.12 'Plus Jakarta Sans', Inter, sans-serif;
+  margin: 14px 0 12px;
+  font: 800 44px/1.12 'Plus Jakarta Sans', Inter, sans-serif;
   letter-spacing: -1.3px;
   color: #fff;
 }
 
 .hero h1 em {
-  font-size: 42px;
+  font-size: 46px;
   color: var(--yellow);
   font-style: normal;
 }
@@ -334,19 +338,19 @@ img {
   max-width: 560px;
   margin: 0;
   color: #edf3ff;
-  font: 500 13.5px/1.65 Inter, sans-serif;
+  font: 500 15.5px/1.65 Inter, sans-serif;
 }
 
 .hero-checks {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 18px;
-  margin-top: 14px;
-  padding-top: 12px;
+  gap: 10px 20px;
+  margin-top: 16px;
+  padding-top: 14px;
   border-top: 1px solid #ffffff30;
   color: #fff;
-  font-size: 11.5px;
-  line-height: 1.4;
+  font-size: 13px;
+  line-height: 1.45;
 }
 
 .hero-checks span {
@@ -523,9 +527,9 @@ img {
 }
 
 .about-content h2 {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   color: var(--navy);
-  font: 800 27px/1.22 'Plus Jakarta Sans', Inter, sans-serif;
+  font: 800 30px/1.2 'Plus Jakarta Sans', Inter, sans-serif;
   letter-spacing: -0.7px;
 }
 
@@ -536,15 +540,15 @@ img {
 .about-content h3 {
   margin: 0 0 12px;
   color: #10264d;
-  font-size: 12.5px;
+  font-size: 14px;
   line-height: 1.45;
   font-weight: 700;
 }
 
 .about-content p {
-  margin: 0 0 16px;
+  margin: 0 0 18px;
   color: #34415a;
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.72;
 }
 
@@ -590,13 +594,13 @@ img {
 .benefit h4 {
   margin: 0 0 2px;
   color: #10264d;
-  font: 700 13px/1.35 'Plus Jakarta Sans', Inter, sans-serif;
+  font: 700 14px/1.35 'Plus Jakarta Sans', Inter, sans-serif;
 }
 
 .benefit p {
   margin: 0;
   color: #34415a;
-  font-size: 10.5px;
+  font-size: 12px;
   line-height: 1.45;
 }
 
@@ -703,15 +707,15 @@ img {
 
 .program-card h3 {
   min-height: 20px;
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   color: #10264d;
-  font: 700 13.5px/1.35 'Plus Jakarta Sans', Inter, sans-serif;
+  font: 700 14.5px/1.35 'Plus Jakarta Sans', Inter, sans-serif;
 }
 
 .program-card p {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   color: #4d5870;
-  font-size: 11.5px;
+  font-size: 12.5px;
   line-height: 1.5;
 }
 
@@ -721,7 +725,7 @@ img {
   gap: 4px;
   margin-top: auto;
   color: #102d73;
-  font-size: 11.5px;
+  font-size: 12.5px;
   font-weight: 700;
 }
 
@@ -961,14 +965,14 @@ img {
 .why-card h3 {
   margin: 10px 0 4px;
   color: #10264d;
-  font: 700 12.5px/1.3 'Plus Jakarta Sans', Inter, sans-serif;
+  font: 700 13.5px/1.3 'Plus Jakarta Sans', Inter, sans-serif;
 }
 
 .why-card p {
   margin: 0;
   color: #4d5870;
-  font-size: 11px;
-  line-height: 1.45;
+  font-size: 12px;
+  line-height: 1.5;
 }
 
 /* Study Support & Exam Mastery (Curved Photo + Icons) */
@@ -1186,7 +1190,7 @@ img {
 .review-copy p {
   margin: 0 0 8px;
   color: #10264d;
-  font-size: 11.5px;
+  font-size: 13px;
   line-height: 1.55;
 }
 
@@ -1200,7 +1204,7 @@ img {
 .review-copy h3 {
   margin: 0;
   color: #10264d;
-  font: 700 10.5px/1.4 Inter, sans-serif;
+  font: 700 12px/1.4 Inter, sans-serif;
 }
 
 .stars {
@@ -1997,13 +2001,13 @@ img {
 .footer-brand > p {
   margin: 10px 0 5px;
   color: #d0d9eb;
-  font-size: 11px;
+  font-size: 12.5px;
   line-height: 1.5;
 }
 
 .footer-motto {
   color: #fff;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
 }
 
@@ -2022,18 +2026,18 @@ img {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 3px;
+  gap: 4px;
 }
 
 .footer-col h3 {
-  margin: 0 0 6px;
+  margin: 0 0 7px;
   color: #fff;
-  font: 700 13px/1.4 'Plus Jakarta Sans', Inter, sans-serif;
+  font: 700 14.5px/1.4 'Plus Jakarta Sans', Inter, sans-serif;
 }
 
 .footer-col > a {
   color: #f0f3fa;
-  font-size: 11px;
+  font-size: 12.5px;
   line-height: 1.65;
 }
 
@@ -2049,7 +2053,7 @@ img {
   gap: 8px;
   margin: 2px 0;
   color: #f0f3fa;
-  font-size: 11px;
+  font-size: 12.5px;
   line-height: 1.6;
 }
 
@@ -2322,18 +2326,41 @@ img {
     height: 2px;
   }
   .hero {
-    min-height: 0;
+    min-height: 760px;
+    background: #072882;
+  }
+  .hero-bg-desktop {
+    display: none;
+  }
+  .hero-bg-mobile {
+    display: block;
+    object-position: right bottom;
+    transform: scale(1.06);
+    transform-origin: right bottom;
+  }
+  .hero-scrim {
+    background: linear-gradient(180deg, rgba(6, 22, 63, 0.5) 0%, rgba(6, 22, 63, 0.22) 42%, rgba(6, 22, 63, 0) 62%);
   }
   .hero-content {
     width: 100%;
-    min-height: 0;
+    min-height: 760px;
     display: flex;
     flex-direction: column;
-    align-items: stretch;
-    padding: 28px 16px 0;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 24px 18px 370px;
   }
   .hero-copy {
-    padding: 0 0 22px;
+    padding: 0;
+    max-width: 100%;
+  }
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .hero-checks {
+    font-size: 12px;
+    gap: 8px 14px;
   }
   .hero-checks span {
     white-space: normal;
@@ -2345,15 +2372,7 @@ img {
   .hero h1,
   .hero h1 em {
     font-size: 30px;
-  }
-  .hero-visual {
-    position: relative;
-    width: calc(100% + 32px);
-    height: 230px;
-    margin: 0 -16px;
-  }
-  .hero-curve {
-    display: none;
+    line-height: 1.15;
   }
   .highlights {
     grid-template-columns: 1fr 1fr;

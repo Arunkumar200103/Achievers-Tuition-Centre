@@ -375,7 +375,27 @@ export default function AchieversHomepage() {
       <main>
         {/* Hero Section */}
         <section className="hero" id="home">
-          <div className="hero-pattern" />
+          <div className="hero-bg-wrap" aria-hidden="true">
+            <Image
+              src="/achievers-hero-desktop-with-children.png"
+              alt=""
+              fill
+              priority
+              loading="eager"
+              sizes="100vw"
+              className="hero-bg-desktop"
+            />
+            <Image
+              src="/achievers-hero-mobile-with-children.png"
+              alt=""
+              fill
+              priority
+              loading="eager"
+              sizes="100vw"
+              className="hero-bg-mobile"
+            />
+            <div className="hero-scrim" />
+          </div>
           <div className="hero-content">
             <div className="hero-copy">
               <span className="admissions-pill">
@@ -410,17 +430,6 @@ export default function AchieversHomepage() {
                 </a>
               </div>
             </div>
-            <div className="hero-visual">
-              <Image
-                src="/hero-classroom.png"
-                alt="Indian schoolchildren studying together in a classroom"
-                fill
-                priority
-                loading="eager"
-                sizes="(max-width: 767px) 100vw, 45vw"
-              />
-            </div>
-            <span className="hero-curve" aria-hidden="true" />
           </div>
         </section>
 
